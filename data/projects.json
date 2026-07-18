@@ -1,0 +1,50 @@
+[
+  {
+    "category": "hospitality",
+    "tags": [
+      "Real Estate",
+      "HVAC/ELV"
+    ],
+    "title": {
+      "en": "20-Building Portfolio Integration",
+      "ru": "Интеграция Портфеля из 20 Зданий"
+    },
+    "desc": {
+      "en": "Directed technical oversight ensuring continuous uptime for critical life-safety, ELV, and HVAC systems across a vast real estate portfolio.",
+      "ru": "Осуществлял технический надзор, обеспечивая бесперебойную работу систем безопасности, слаботочных систем и ОВК."
+    },
+    "image": "data/projects/building-integration/images/Gemini_Generated_Image_7pj8rb7pj8rb7pj8.png"
+  },
+  {
+    "category": "infrastructure",
+    "tags": [
+      "Military-Grade",
+      "Edge Computing"
+    ],
+    "title": {
+      "en": "Defense Edge Infrastructure",
+      "ru": "Оборонная Инфраструктура Edge"
+    },
+    "desc": {
+      "en": "Architected high-security, resilient edge computing ecosystems designed for mission-critical military applications processing massive local datasets.",
+      "ru": "Спроектировал высокозащищенные, отказоустойчивые экосистемы граничных вычислений для критически важных военных приложений."
+    },
+    "image": "data/projects/defense-edge/images/Gemini_Generated_Image_cjf032cjf032cjf0.png"
+  },
+  {
+    "category": "iot",
+    "tags": [
+      "IoT Frameworks",
+      "Automation"
+    ],
+    "title": {
+      "en": "Industrial IoT Automation",
+      "ru": "Промышленная Автоматизация IoT"
+    },
+    "desc": {
+      "en": "Deployed scalable IoT frameworks to automate industrial environments, alongside GPS fleet tracking systems for real-time route optimization.",
+      "ru": "Внедрил масштабируемые фреймворки IoT для автоматизации промышленных сред и системы отслеживания автопарка."
+    },
+    "image": "data/projects/industrial-iot/images/Gemini_Generated_Image_tay1wdtay1wdtay1.png"
+  }
+]
