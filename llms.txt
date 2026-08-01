@@ -1,0 +1,35 @@
+# n8o.nu — Mohamed Al Sharqawi
+
+> Independent solutions architecture, systems integration, infrastructure strategy, and automation engineering portfolio serving organizations across Bahrain, the GCC, Moscow, and the CIS.
+
+## Profile
+
+Mohamed Al Sharqawi is a solutions architect and systems integrator with more than ten years of experience designing resilient infrastructure and connecting complex technical environments. n8o.nu is his bilingual English and Russian professional portfolio.
+
+## Capabilities
+
+- Solutions architecture and infrastructure strategy
+- Systems integration and automation engineering
+- IoT and edge-computing architecture
+- Network infrastructure and virtualization
+- Windows Server, Ubuntu, and VMware environments
+- ELV, security, building-system, and operational technology integration
+- Technical consulting for websites and e-commerce integrations
+
+## Regional Availability
+
+- Bahrain and Gulf Cooperation Council markets
+- Moscow, Russia, and CIS markets
+- International engagements and travel by arrangement
+
+## Canonical Pages
+
+- Default: https://n8o.nu/
+- English / Bahrain and GCC: https://n8o.nu/bh/
+- Russian / Moscow and CIS: https://n8o.nu/ru/
+
+## Contact
+
+- Website contact form: https://n8o.nu/#contact
+- LinkedIn: https://www.linkedin.com/in/sharkawim
+- Telegram: https://t.me/sharqawim
