@@ -1,0 +1,9 @@
+.netlify/
+.git/
+node_modules/
+README.md
+readme.md
+LICENSE
+package.json
+package-lock.json
+netlify.toml
