@@ -1,7 +1,7 @@
 {
   "name": "portfolio-cv",
   "version": "1.0.0",
-  "description": "Mohamed Al Sharqawi Portfolio CV",
+  "description": "N8O enterprise systems architecture static site",
   "scripts": {
     "build": "echo \"No build step required\""
   }

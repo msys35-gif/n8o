@@ -1,26 +1,33 @@
-# n8o.nu — Mohamed Al Sharqawi
+# N8O — Enterprise Systems Architecture
 
-> Independent solutions architecture, systems integration, infrastructure strategy, and automation engineering portfolio serving organizations across Bahrain, the GCC, Moscow, and the CIS.
+> N8O designs and integrates enterprise infrastructure, IoT, advanced automation, security, datacenter, telecommunications and software systems. Bahrain/GCC and Moscow/CIS are primary service areas and target execution markets.
 
-## Profile
+## Core Capabilities
 
-Mohamed Al Sharqawi is a solutions architect and systems integrator with more than ten years of experience designing resilient infrastructure and connecting complex technical environments. n8o.nu is his bilingual English and Russian professional portfolio.
+- Solution design and systems architecture for IoT, wired and wireless networks, technical discovery and infrastructure migration
+- Advanced automation including IP HVAC control, smart lighting matrices, utility monitoring and access workflows
+- Enterprise security including AI surveillance overlays, biometric controls, turnstiles and dynamic access management
+- Datacenter and telecommunications infrastructure including rack architecture, fiber commissioning, virtualization and power continuity
+- Mobile and API integration including custom open APIs, Bitrix24 and CRM synchronization, IP telephony and operational dashboards
+- IoT hardware and edge engineering across sensors, gateways, field protocols, local processing and connected operations
 
-## Capabilities
+## Delivery Approach
 
-- Solutions architecture and infrastructure strategy
-- Systems integration and automation engineering
-- IoT and edge-computing architecture
-- Network infrastructure and virtualization
-- Windows Server, Ubuntu, and VMware environments
-- ELV, security, building-system, and operational technology integration
-- Technical consulting for websites and e-commerce integrations
+N8O provides vendor-neutral architecture, integration strategy, commissioning logic and technical oversight for new facilities, infrastructure migrations and operational upgrades. The objective is to make physical, network, compute, software and human workflow layers operate as one resilient system.
 
-## Regional Availability
+## Service Areas
 
-- Bahrain and Gulf Cooperation Council markets
-- Moscow, Russia, and CIS markets
-- International engagements and travel by arrangement
+- Bahrain and Gulf Cooperation Council markets, including Saudi Arabia and the United Arab Emirates
+- Moscow, Russia and Commonwealth of Independent States markets
+- Project-based international work by arrangement
+
+## Selected Engagement Experience
+
+CH9, Energy Gym, Gracie Gym, World Care Industries, TNG Call Center, Arabella Cafe, Franco Restaurant and Sar Villa Project.
+
+## Founder
+
+N8O engineering and strategy are led by Mohamed Al Sharqawi, Founder and Lead Systems Architect, with cross-disciplinary experience in networks, infrastructure, automation, operational technology and business systems.
 
 ## Canonical Pages
 
@@ -30,6 +37,6 @@ Mohamed Al Sharqawi is a solutions architect and systems integrator with more th
 
 ## Contact
 
-- Website contact form: https://n8o.nu/#contact
+- Project intake: https://n8o.nu/#contact
 - LinkedIn: https://www.linkedin.com/in/sharkawim
 - Telegram: https://t.me/sharqawim
