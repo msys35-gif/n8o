@@ -1,50 +1,78 @@
 [
   {
+    "id": "building-integration",
     "category": "hospitality",
-    "tags": [
-      "Real Estate",
-      "HVAC/ELV"
-    ],
+    "index": "01",
+    "tags": ["Real Estate", "ELV / HVAC", "Life Safety"],
     "title": {
       "en": "20-Building Portfolio Integration",
-      "ru": "Интеграция Портфеля из 20 Зданий"
+      "ru": "Интеграция портфеля из 20 зданий"
     },
     "desc": {
-      "en": "Directed technical oversight ensuring continuous uptime for critical life-safety, ELV, and HVAC systems across a vast real estate portfolio.",
-      "ru": "Осуществлял технический надзор, обеспечивая бесперебойную работу систем безопасности, слаботочных систем и ОВК."
+      "en": "Unified technical oversight across life-safety, low-voltage and environmental systems for a multi-site real estate operator.",
+      "ru": "Единый технический надзор за системами жизнеобеспечения, слаботочными и климатическими системами оператора недвижимости."
     },
+    "kpis": [
+      { "value": "20", "label": { "en": "Buildings", "ru": "Зданий" } },
+      { "value": "3", "label": { "en": "Critical layers", "ru": "Критических уровня" } }
+    ],
     "image": "/data/projects/building-integration/images/Gemini_Generated_Image_7pj8rb7pj8rb7pj8.png"
   },
   {
+    "id": "defense-edge",
     "category": "infrastructure",
-    "tags": [
-      "Military-Grade",
-      "Edge Computing"
-    ],
+    "index": "02",
+    "tags": ["Defense", "Edge Computing", "Encrypted Networks"],
     "title": {
-      "en": "Defense Edge Infrastructure",
-      "ru": "Оборонная Инфраструктура Edge"
+      "en": "Defense Edge Ecosystems",
+      "ru": "Оборонные Edge-экосистемы"
     },
     "desc": {
-      "en": "Architected high-security, resilient edge computing ecosystems designed for mission-critical military applications processing massive local datasets.",
-      "ru": "Спроектировал высокозащищенные, отказоустойчивые экосистемы граничных вычислений для критически важных военных приложений."
+      "en": "Resilient edge architecture for local processing, protected communications and low-latency decisions in demanding environments.",
+      "ru": "Отказоустойчивая edge-архитектура для локальной обработки, защищенной связи и решений с низкой задержкой в сложных условиях."
     },
+    "kpis": [
+      { "value": "99.999%", "label": { "en": "Target uptime", "ru": "Целевая доступность" } },
+      { "value": "Local", "label": { "en": "Data processing", "ru": "Обработка данных" } }
+    ],
     "image": "/data/projects/defense-edge/images/Gemini_Generated_Image_cjf032cjf032cjf0.png"
   },
   {
-    "category": "iot",
-    "tags": [
-      "IoT Frameworks",
-      "Automation"
-    ],
+    "id": "industrial-iot",
+    "category": "infrastructure",
+    "index": "03",
+    "tags": ["Industrial IoT", "Automation", "Telematics"],
     "title": {
-      "en": "Industrial IoT Automation",
-      "ru": "Промышленная Автоматизация IoT"
+      "en": "Industrial IoT & Fleet Intelligence",
+      "ru": "Промышленный IoT и аналитика автопарка"
     },
     "desc": {
-      "en": "Deployed scalable IoT frameworks to automate industrial environments, alongside GPS fleet tracking systems for real-time route optimization.",
-      "ru": "Внедрил масштабируемые фреймворки IoT для автоматизации промышленных сред и системы отслеживания автопарка."
+      "en": "Scalable IoT frameworks and GPS telematics that connected field assets to real-time operational decisions.",
+      "ru": "Масштабируемые IoT-фреймворки и GPS-телематика, связавшие полевые активы с операционными решениями в реальном времени."
     },
+    "kpis": [
+      { "value": "24/7", "label": { "en": "Asset visibility", "ru": "Контроль активов" } },
+      { "value": "Live", "label": { "en": "Route data", "ru": "Данные маршрутов" } }
+    ],
     "image": "/data/projects/industrial-iot/images/Gemini_Generated_Image_tay1wdtay1wdtay1.png"
+  },
+  {
+    "id": "mission-networks",
+    "category": "infrastructure",
+    "index": "04",
+    "tags": ["Networking", "PTP Wireless", "Systems Integration"],
+    "title": {
+      "en": "Long-Range Mission Networks",
+      "ru": "Дальние сети критической связи"
+    },
+    "desc": {
+      "en": "Wired and point-to-point wireless designs extending high-speed connectivity across complex operational sites.",
+      "ru": "Проводные и point-to-point беспроводные решения для высокоскоростной связи на сложных операционных объектах."
+    },
+    "kpis": [
+      { "value": "5km+", "label": { "en": "PTP distance", "ru": "Дальность PTP" } },
+      { "value": "E2E", "label": { "en": "Integration", "ru": "Интеграция" } }
+    ],
+    "image": "/data/projects/defense-edge/images/Gemini_Generated_Image_cjf032cjf032cjf0.png"
   }
 ]
