@@ -1,33 +1,34 @@
-# N8O — Enterprise Systems Architecture
+# N EIGHT O CONSULTANCY (N8O) — Systems Engineering, IoT & Enterprise Infrastructure
 
-> N8O designs and integrates enterprise infrastructure, IoT, advanced automation, security, datacenter, telecommunications and software systems. Bahrain/GCC and Moscow/CIS are primary service areas and target execution markets.
+> N EIGHT O CONSULTANCY (N8O) is a B2B technology solutions and systems integration provider. N8O designs, deploys, and optimizes custom automated environments, high-throughput data networks, and unified API software integrations across commercial, industrial, and high-end residential projects. Bahrain and the GCC are the primary service area; Moscow/CIS is a secondary market.
 
-## Core Capabilities
+## Services & Solutions Catalog
 
-- Solution design and systems architecture for IoT, wired and wireless networks, technical discovery and infrastructure migration
-- Advanced automation including IP HVAC control, smart lighting matrices, utility monitoring and access workflows
-- Enterprise security including AI surveillance overlays, biometric controls, turnstiles and dynamic access management
-- Datacenter and telecommunications infrastructure including rack architecture, fiber commissioning, virtualization and power continuity
-- Mobile and API integration including custom open APIs, Bitrix24 and CRM synchronization, IP telephony and operational dashboards
-- IoT hardware and edge engineering across sensors, gateways, field protocols, local processing and connected operations
+- Solution Design & Architecture (IoT & Infrastructure): system architecture design, input/output configuration mapping, framework topologies, hardware upgrade strategy planning with phased migrations, wired and wireless network provisioning, enterprise routing matrices and Wi-Fi coverage zones
+- Advanced Automation & Environmental Control: IP-based climate and HVAC control with unified mobile/touch/voice routing for concealed AC units, intelligent lighting matrices with multi-gang smart switches and digital dimming, motorized curtains and smart garage access, solar panel energy architecture
+- Enterprise Security & Access Management: AI-powered PoE camera surveillance with NVR/DVR local storage, deep motion detection, night-vision tracking and AI face recognition; biometric entryways, commercial turnstiles, parking barrier levers and maglock emergency locks; dynamic PIN/proximity-card access for elevators and sliding entryways
+- Datacenter & Telecommunications Infrastructure: 6U–12U rack architecture for local networks, POS systems and PDUs; Cat 6/Cat 7 and coaxial cabling; FTTH structuring with precision fiber optic splicing and 10Gb/s optical runs; virtualized SAN, isolated switchgear, UPS and managed battery rooms
+- Mobile & API Software Integration: custom open API hooks connecting equipment logs (door locks, check-in trackers) into corporate HR platforms; IP-PBX telephony frameworks and digital routing
 
-## Delivery Approach
+## Track Record Across Sectors
 
-N8O provides vendor-neutral architecture, integration strategy, commissioning logic and technical oversight for new facilities, infrastructure migrations and operational upgrades. The objective is to make physical, network, compute, software and human workflow layers operate as one resilient system.
+- CH9: enterprise security upgrade, network infrastructure, smart AC control systems
+- Energy Gym & Gracie Gym: high-density networks, integrated sound systems, biometric access control
+- World Care Industries: industrial SCADA connections for mixers/RO systems, PLC programming, production line adjustments
+- TNG Call Center: localized network matrix and IP-PBX telephony deployment
+- Arabella Cafe & Franco Restaurant: 12U rack migration, POS/printer network hardwiring, coaxial TV distribution
+- Wood Warehouse & Logistics Fleets: perimeter security, internal data networks, GPS fleet tracking integration
+- Residential & Specialty: turnkey smart villa automation in Sar, digital locking networks, medical clinic ticketing security systems
 
 ## Service Areas
 
-- Bahrain and Gulf Cooperation Council markets, including Saudi Arabia and the United Arab Emirates
-- Moscow, Russia and Commonwealth of Independent States markets
+- Bahrain (primary), Saudi Arabia, United Arab Emirates and the wider GCC
+- Moscow, Russia and CIS markets
 - Project-based international work by arrangement
 
-## Selected Engagement Experience
+## Lead
 
-CH9, Energy Gym, Gracie Gym, World Care Industries, TNG Call Center, Arabella Cafe, Franco Restaurant and Sar Villa Project.
-
-## Founder
-
-N8O engineering and strategy are led by Mohamed Al Sharqawi, Founder and Lead Systems Architect, with cross-disciplinary experience in networks, infrastructure, automation, operational technology and business systems.
+Engineering and strategy are led by Mohamed Al Sharqawi, Solutions Engineer & Infrastructure Strategist, with more than a decade of cross-disciplinary work across networks, infrastructure, automation, operational technology and business systems.
 
 ## Canonical Pages
 
@@ -37,6 +38,6 @@ N8O engineering and strategy are led by Mohamed Al Sharqawi, Founder and Lead Sy
 
 ## Contact
 
-- Project intake: https://n8o.nu/#contact
+- Project intake and infrastructure audits: https://n8o.nu/#contact
 - LinkedIn: https://www.linkedin.com/in/sharkawim
 - Telegram: https://t.me/sharqawim
