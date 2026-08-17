@@ -1,5 +1,37 @@
 [
   {
+    "category": "security",
+    "tags": [
+      "Biometric Access",
+      "Turnstiles & Barriers"
+    ],
+    "title": {
+      "en": "Perimeter & Barrier Commissioning",
+      "ru": "Ввод Периметра и Барьеров"
+    },
+    "desc": {
+      "en": "Commissioned multi-layered biometric entryways, custom commercial turnstiles, parking lot barrier gate levers and maglock emergency locks with fire-alarm integration.",
+      "ru": "Ввел в эксплуатацию многоуровневую биометрию, коммерческие турникеты, парковочные шлагбаумы и электромагнитные аварийные замки с интеграцией пожарной сигнализации."
+    },
+    "image": "/images/turnstiles-parking-barriers-maglock-perimeter-bahrain.webp"
+  },
+  {
+    "category": "security",
+    "tags": [
+      "Credential Provisioning",
+      "Elevators & Entryways"
+    ],
+    "title": {
+      "en": "Multi-Tenant Access Provisioning",
+      "ru": "Мультиарендный Контроль Доступа"
+    },
+    "desc": {
+      "en": "Provisioned multi-tenant credentials — dynamic PINs, proximity cards and biometrics — across sliding entryways, elevator cabins and dedicated service entries, integrated with building BMS.",
+      "ru": "Настроил мультиарендные учетные данные — динамические PIN, проксимити-карты и биометрию — для раздвижных входов, лифтовых кабин и служебных входов с интеграцией в BMS здания."
+    },
+    "image": "/images/biometric-access-control-credential-provisioning-bahrain.webp"
+  },
+  {
     "category": "hospitality",
     "tags": [
       "Real Estate",

@@ -1,23 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://n8o.nu/</loc>
-    <lastmod>2026-08-01</lastmod>
+    <lastmod>2026-08-17</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://n8o.nu/" />
     <xhtml:link rel="alternate" hreflang="en-BH" href="https://n8o.nu/bh/" />
     <xhtml:link rel="alternate" hreflang="ru-RU" href="https://n8o.nu/ru/" />
+    <image:image>
+      <image:loc>https://n8o.nu/images/intelligent-infrastructure-systems-integration-bahrain.webp</image:loc>
+      <image:title>Intelligent infrastructure and systems integration in Bahrain by N EIGHT O CONSULTANCY (N8O)</image:title>
+      <image:caption>Unified delivery chain: IoT solution design, environmental control, AI security, datacenter racks with 10Gb/s fiber, and API integration.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://n8o.nu/images/smart-climate-hvac-automation-iot-control-bahrain.webp</image:loc>
+      <image:title>Smart climate and HVAC automation control in Bahrain</image:title>
+      <image:caption>Unified mobile, touch and voice-command routing to concealed AC units through an IoT gateway.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://n8o.nu/images/ai-poe-cctv-surveillance-nvr-security-bahrain.webp</image:loc>
+      <image:title>AI PoE CCTV surveillance and NVR security installation in Bahrain</image:title>
+      <image:caption>PoE camera ecosystems with NVR local storage, deep motion detection, night vision and AI face recognition.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://n8o.nu/images/biometric-access-control-credential-provisioning-bahrain.webp</image:loc>
+      <image:title>Biometric access control and credential provisioning in Bahrain</image:title>
+      <image:caption>Multi-tenant PIN, proximity card and biometric credentials for elevators, sliding entryways and service entries.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://n8o.nu/images/turnstiles-parking-barriers-maglock-perimeter-bahrain.webp</image:loc>
+      <image:title>Turnstiles, parking barriers and maglock perimeter security in Bahrain</image:title>
+      <image:caption>Commercial turnstiles, parking lot barrier levers and magnetic emergency door locks commissioned turnkey.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://n8o.nu/bh/</loc>
-    <lastmod>2026-08-01</lastmod>
+    <lastmod>2026-08-17</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://n8o.nu/" />
     <xhtml:link rel="alternate" hreflang="en-BH" href="https://n8o.nu/bh/" />
     <xhtml:link rel="alternate" hreflang="ru-RU" href="https://n8o.nu/ru/" />
+    <image:image>
+      <image:loc>https://n8o.nu/images/intelligent-infrastructure-systems-integration-bahrain.webp</image:loc>
+      <image:title>Intelligent infrastructure and systems integration in Bahrain by N EIGHT O CONSULTANCY (N8O)</image:title>
+      <image:caption>Unified delivery chain: IoT solution design, environmental control, AI security, datacenter racks with 10Gb/s fiber, and API integration.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://n8o.nu/images/smart-climate-hvac-automation-iot-control-bahrain.webp</image:loc>
+      <image:title>Smart climate and HVAC automation control in Bahrain</image:title>
+      <image:caption>Unified mobile, touch and voice-command routing to concealed AC units through an IoT gateway.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://n8o.nu/images/ai-poe-cctv-surveillance-nvr-security-bahrain.webp</image:loc>
+      <image:title>AI PoE CCTV surveillance and NVR security installation in Bahrain</image:title>
+      <image:caption>PoE camera ecosystems with NVR local storage, deep motion detection, night vision and AI face recognition.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://n8o.nu/images/biometric-access-control-credential-provisioning-bahrain.webp</image:loc>
+      <image:title>Biometric access control and credential provisioning in Bahrain</image:title>
+      <image:caption>Multi-tenant PIN, proximity card and biometric credentials for elevators, sliding entryways and service entries.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://n8o.nu/images/turnstiles-parking-barriers-maglock-perimeter-bahrain.webp</image:loc>
+      <image:title>Turnstiles, parking barriers and maglock perimeter security in Bahrain</image:title>
+      <image:caption>Commercial turnstiles, parking lot barrier levers and magnetic emergency door locks commissioned turnkey.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://n8o.nu/ru/</loc>
-    <lastmod>2026-08-01</lastmod>
+    <lastmod>2026-08-17</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://n8o.nu/" />
     <xhtml:link rel="alternate" hreflang="en-BH" href="https://n8o.nu/bh/" />
     <xhtml:link rel="alternate" hreflang="ru-RU" href="https://n8o.nu/ru/" />
